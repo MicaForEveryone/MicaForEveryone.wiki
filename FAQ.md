@@ -3,7 +3,7 @@ It's a bug in DWM and seems like it was there since Windows 8, but looks like it
 
 
 ## Window doesn't have Mica background after enabling Extend Window Frame Into Client Area, or it's not rendering correctly
-Just disable it, It doesn't work at all and it is expected to not work. in some special cases like Console Host Window, it works. In most apps you would see white text on white background.
+Just disable it. In some special cases like Console Host Window, it works. In most apps you would see white text on white background.
 
 
 ## Window is not displaying properly
