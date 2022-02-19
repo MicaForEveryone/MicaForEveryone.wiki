@@ -50,16 +50,16 @@ An enumerated type that tells what should be done to backdrop of windows. Value 
 * For `Mica` you need at least Windows 11 build 22000 and for `Acrylic` and `Tabbed` you need at least Windows 11 build 22523.
 * This option doesn't work in any Windows 11 builds in the 22494.xxx - 22518.xxx range.
 
-### `ExtendFrameIntoClientArea`
+### `ExtendFrameIntoClientArea`/`ExtendFrameToClientArea`
+* **Name change:** `ExtendFrameIntoClientArea` is the new name for `ExtendFrameToClientArea` for version 0.1.0.0 Third Experimental Release and upwards.
 * Type: `bool`
-* No special requirements.
 * If its value is `true` then it calls `DwmExtendFrameIntoClientArea`. In some windows it causes to backdrop effect be rendered on background of windows. However, on most windows, this setting will do nothing or break them. 
 * This method is introduced with Aero so it works on all versions of Windows 10 and Windows 11.
 * Requires application restarts to undo.
 
 ### `EnableBlurBehind`
+* **Note:** It is not recommended to turn on this option on Windows 11 as it will cause flashes and lags while moving and resizing windows.
 * Type: `bool`
-* No special requirements.
-  * **Note:** It is not recommended to turn on this option on Windows 11 as it will cause flashes and lags while moving and resizing windows.
+* Requires Mica For Everyone version 0.1.0.1 Beta or newer
 * If its value is `true` then it uses some undocumented methods to make window translucent and blurred.
 * Requires application restarts to undo.
