@@ -8,7 +8,7 @@ SectionType: "parameter" {
 ```
 
 ## Section Types
-* Global: Applies to all windows. There must be exactly one instance of this type. This will be applies if no other rule is matched.
+* Global: Applies to all windows. There must be exactly one instance of this type. This will be applied if no other rules are applicable.
 * Process: Applies to all windows from a specific process. Process name must be specified as parameter. Process name is program's executable file name without .exe (or any other) extension.
 * Class: Applies to all windows with a specific class name. Class name must be specified as parameter.
 
@@ -20,6 +20,7 @@ There are types of data that can be passed to fields.
 Can be `True` or `False`, or `true` or `false`. Use `True` to enable and `False` to disable an option.
 
 ### `TitleBarColorMode`
+
 An enumerated type that tells what should be done to color theme of window's titlebar. Value is case-sensitive.
 * `Default`: don't do anything
 * `System`: use system's color theme
@@ -27,6 +28,7 @@ An enumerated type that tells what should be done to color theme of window's tit
 * `Dark`: use dark color theme
 
 ### `BackdropType`
+
 An enumerated type that tells what should be done to backdrop of windows. Value is case-sensitive.
 * `Default`: don't do anything
 * `None`: disable backdrop, if app already has backdrop.
@@ -38,22 +40,26 @@ An enumerated type that tells what should be done to backdrop of windows. Value 
 ## Fields
 ### `TitleBarColor`
 * Type: `TitleBarColorMode`
-* At least requires Windows 10 build 19041.
+* Requires Windows 10 build 19041 or newer.
 * It sets color theme of titlebar of window.
 
 ### `BackdropPreference`
 * Type: `BackdropType`
-* At least requires Windows 11 build 22000.
-* It sets type of backdrop to be applied to window. 
+* Requires Windows 11 build 22000 or newer.
+* It determines the type of backdrop to be applied to window.
 * For `Mica` you need at least Windows 11 build 22000 and for `Acrylic` and `Tabbed` you need at least Windows 11 build 22523.
+* This option doesn't work in any Windows 11 builds in the 22494.xxx - 22518.xxx range.
 
 ### `ExtendFrameIntoClientArea`
 * Type: `bool`
 * No special requirements.
-* If its value is `true` then it calls `DwmExtendFrameIntoClientArea`. in some windows it causes to backdrop effect be rendered on background of window. in the most of windows it just break them. 
+* If its value is `true` then it calls `DwmExtendFrameIntoClientArea`. In some windows it causes to backdrop effect be rendered on background of windows. However, on most windows, this setting will do nothing or break them. 
 * This method is introduced with Aero so it works on all versions of Windows 10 and Windows 11.
+* Requires application restarts to undo.
 
 ### `EnableBlurBehind`
 * Type: `bool`
 * No special requirements.
+  * **Note:** It is not recommended to turn on this option on Windows 11 as it will cause flashes and lags while moving and resizing windows.
 * If its value is `true` then it uses some undocumented methods to make window translucent and blurred.
+* Requires application restarts to undo.
