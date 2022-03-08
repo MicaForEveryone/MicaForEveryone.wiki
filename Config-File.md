@@ -14,7 +14,7 @@ SectionType: "parameter" {
 
 
 ## Field Types
-There are current three types of data that can be passed to fields.
+There are currently three types of data that can be passed to fields.
 
 ### `bool`
 Can be `True` or `False`, or `true` or `false`. Use `True` to enable and `False` to disable an option.
