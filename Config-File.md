@@ -53,7 +53,7 @@ An enumerated type that tells what should be done to backdrop of windows. Value 
 ### `ExtendFrameIntoClientArea`/`ExtendFrameToClientArea`
 * **Name change:** `ExtendFrameIntoClientArea` is the new name for `ExtendFrameToClientArea` for version 0.1.0.0 Third Experimental Release and upwards.
 * Type: `bool`
-* If its value is `true` then it calls `DwmExtendFrameIntoClientArea`. In some windows it causes to backdrop effect be rendered on background of windows. However, on most windows, this setting will do nothing or break them. 
+* If its value is `true` then it calls `DwmExtendFrameIntoClientArea`. In some windows the backdrop effect is rendered on the window backgrounds. However, on most windows, this setting will do nothing or break them. 
 * This method is introduced with Aero so it works on all versions of Windows 10 and Windows 11.
 * Requires application restarts to undo.
 
