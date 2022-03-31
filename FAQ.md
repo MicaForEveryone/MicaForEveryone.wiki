@@ -8,3 +8,6 @@ Just disable it. In some special cases like Console Host Window, it works. In mo
 
 ## Window is not displaying properly
 Create a rule for process or class of this window and set backdrop type and titlebar color to default, also don't enable Extend Frame Into Client Area and Blur Behind. Mica For Everyone will ignore matching windows so it'll displayed as Mica For Everyone is not running.
+
+## Is there any way to apply Mica to Firefox's titlebar?
+Use [Wavefox](https://github.com/QNetITQ/WaveFox) theme.
