@@ -1,4 +1,8 @@
-## Zip File
+## System requirements
+
+[.NET Core 3.1](https://dotnet.microsoft.com/download/dotnet/3.1) and [Visual C++ Runtime](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#visual-studio-2015-2017-2019-and-2022)
+
+## ZIP File
 
 Just extract its content anywhere you want and then run it. It contains build output. Config file will be saved in `%LocalAppData%\Mica For Everyone` but you can change it from app's Settings, your change will be saved in `HKEY_CURRENT_USER\Software\MicaForEveryone`.
 
