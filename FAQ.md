@@ -1,3 +1,7 @@
+## When I launch Mica For Everyone, it asks to download and install .NET Core but when I press Yes nothing happens.
+
+It's not working for some reason, but you can download and install .NET Core 3.1 from [this](https://dotnet.microsoft.com/download/dotnet/3.1) link to fix the problem.
+
 ## What versions of Windows does Mica For Everyone support?
 
 Mica For Everyone officially supports Windows 11 (21H2) or newer. However, the app has also been confirmed to work on Windows 10 (version 2004) or higher, albeit with some notable limitations (see [#65](/MicaForEveryone/MicaForEveryone/issue/65)):
