@@ -23,9 +23,7 @@ Create a rule for process or class of this window and set backdrop type and titl
 ## Is there any way to apply Mica to a browser's title bar?
 ### Firefox
 
-**NOTE:** Firefox version 115 or lower is required, as Firefox 117 removed the Windows 7 glass code.
-
-Use [Wavefox](https://github.com/QNetITQ/WaveFox) theme.
+You'll need to use Firefox 115 ESR or earlier (as 117 removed the "Glass" code which Mica For Everyone requires) and install a CSS theme that uses `-moz-appearance: -moz-win-glass`.
 
 ### Chromium
   - **NOTE:** The following instruction may not apply to all Chromium browsers.
